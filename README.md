@@ -35,7 +35,7 @@ My work blends **engineering precision with product thinking**, helping business
 All of my professional and open-source work: [sameerfaridi.in](https://sameerfaridi.in/)  
 Featuring fullstack systems, dynamic admin dashboards, and React Native apps deployed at scale.
 
-## 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1Wjzo6y5YhC53rJ9cEITVqbZ3X6FyMgug/view?usp=sharing)
+## 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1V197d36xDDZ1tDH-_ewopJbyUBabHaUs/view?usp=sharing)
 
 
 ## 🏆 Featured Work  
